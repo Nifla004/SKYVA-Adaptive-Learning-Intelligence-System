@@ -152,8 +152,8 @@ Wozniak (1990). Optimization of Learning. SuperMemo SM-2 algorithm.
 Demsar (2006). Statistical Comparisons of Classifiers over Multiple Data Sets. Journal of Machine Learning Research.
 
 ## **About the Author**
-Nifla Nalakath
-BTech in Computer Science and Engineering
+Nifla Nalakath,
+BTech in CSE, 
 APJ Abdul Kalam Technological University, Kerala, India
 
 niflanalakath@gmail.com
